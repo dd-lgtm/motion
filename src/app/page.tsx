@@ -1,65 +1,111 @@
-import Image from "next/image";
+import CategoryCard from "@/components/ui/CategoryCard";
+
+const categories = [
+  {
+    title: "状态反馈",
+    description: "加载动画、成功提示、错误反馈、进度条、骨架屏等用户操作状态反馈组件",
+    href: "/categories/status-feedback",
+    count: 0,
+  },
+  {
+    title: "页面过渡",
+    description: "路由切换动画、展开收起、弹窗出入场、Tab 切换等页面级过渡效果",
+    href: "/categories/page-transition",
+    count: 0,
+  },
+  {
+    title: "引导与提示",
+    description: "Tooltip 提示、新手引导、步骤引导 Tour、气泡确认框等辅助交互组件",
+    href: "/categories/guidance",
+    count: 0,
+  },
+  {
+    title: "内容滚动与列表动效",
+    description: "虚拟滚动、无限滚动、懒加载入场、瀑布流动画、拖拽排序等列表交互",
+    href: "/categories/scroll-list",
+    count: 0,
+  },
+  {
+    title: "组件微交互",
+    description: "按钮点击、输入框聚焦、卡片悬浮、开关切换等基础组件的细腻微交互",
+    href: "/categories/micro-interaction",
+    count: 0,
+  },
+  {
+    title: "装饰与氛围动效",
+    description: "背景渐变、粒子效果、光影动画、数据可视化装饰等氛围渲染效果",
+    href: "/categories/decoration",
+    count: 0,
+  },
+];
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <div className="mx-auto max-w-6xl">
+      {/* Hero section */}
+      <section className="mb-12">
+        <div className="rounded-2xl border border-card-border bg-card-bg p-10 relative overflow-hidden">
+          {/* Background decoration */}
+          <div className="absolute -top-20 -right-20 h-60 w-60 rounded-full bg-accent-bg blur-3xl" />
+          <div className="absolute -bottom-10 -left-10 h-40 w-40 rounded-full bg-taimei-brand-blue-20 blur-3xl" />
+
+          <div className="relative">
+            <h1 className="mb-3 text-3xl font-bold tracking-tight text-foreground">
+              Motion UI
+            </h1>
+            <p className="mb-2 text-lg text-accent font-medium">
+              为现代 Web 应用打造的动效组件库
+            </p>
+            <p className="max-w-2xl text-sm leading-relaxed text-muted">
+              基于 Next.js + TypeScript + Tailwind CSS，提供 6 大分类的交互动效组件。
+              每个组件都经过精心设计，开箱即用，帮助开发者快速构建富有表现力的用户界面。
+            </p>
+
+            <div className="mt-6 flex items-center gap-4">
+              <div className="flex items-center gap-2 rounded-full bg-accent-bg px-4 py-2 text-sm text-accent">
+                <span className="inline-block h-2 w-2 rounded-full bg-accent" />
+                React 19
+              </div>
+              <div className="flex items-center gap-2 rounded-full bg-accent-bg px-4 py-2 text-sm text-accent">
+                <span className="inline-block h-2 w-2 rounded-full bg-accent" />
+                TypeScript
+              </div>
+              <div className="flex items-center gap-2 rounded-full bg-accent-bg px-4 py-2 text-sm text-accent">
+                <span className="inline-block h-2 w-2 rounded-full bg-accent" />
+                Tailwind CSS
+              </div>
+            </div>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+      </section>
+
+      {/* Stats */}
+      <section className="mb-10 grid grid-cols-4 gap-4">
+        {[
+          { label: "动效分类", value: "6" },
+          { label: "组件总数", value: "0" },
+          { label: "代码演示", value: "0" },
+          { label: "文档覆盖", value: "0%" },
+        ].map((stat) => (
+          <div
+            key={stat.label}
+            className="rounded-xl border border-card-border bg-card-bg p-4 text-center"
           >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+            <div className="text-2xl font-bold text-foreground">{stat.value}</div>
+            <div className="mt-1 text-xs text-muted">{stat.label}</div>
+          </div>
+        ))}
+      </section>
+
+      {/* Category grid */}
+      <section>
+        <h2 className="mb-5 text-lg font-semibold text-foreground">动效分类</h2>
+        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {categories.map((cat) => (
+            <CategoryCard key={cat.href} {...cat} />
+          ))}
         </div>
-      </main>
+      </section>
     </div>
   );
 }
