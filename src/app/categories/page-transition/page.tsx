@@ -7,38 +7,50 @@ export default function PageTransitionPage() {
       <div className="mb-8">
         <h1 className="mb-2 text-2xl font-bold text-foreground">页面过渡</h1>
         <p className="text-sm text-muted">
-          路由切换动画、展开收起、弹窗出入场、Tab 切换等页面级过渡效果
+          页面、弹窗、模块切换时的过渡动画，包括页面转场、弹窗浮层、模块显隐、路由切换等
         </p>
       </div>
 
-      {/* Component sections - placeholders */}
+      {/* Component sections */}
       <div className="space-y-8">
         <section>
           <h2 className="mb-4 text-lg font-semibold text-foreground">
-            Route Transition 路由切换
+            Page Transition
           </h2>
-          <DemoPlaceholder title="Route Transition" description="页面路由切换时的淡入淡出、滑动过渡" />
+          <DemoPlaceholder
+            title="Page Transition"
+            description="左右滑页、上下推拉、淡入淡出、缩放进入、翻转、立方体切换、蒙层渐显"
+          />
         </section>
 
         <section>
           <h2 className="mb-4 text-lg font-semibold text-foreground">
-            Modal / Drawer 弹窗与抽屉
+            Modal / Overlay
           </h2>
-          <DemoPlaceholder title="Modal / Drawer" description="弹窗、抽屉、侧边面板的出入场动画" />
+          <DemoPlaceholder
+            title="Modal / Overlay"
+            description="底部弹出、居中缩放弹出、侧边抽屉滑入、蒙层淡黑、关闭反向退场"
+          />
         </section>
 
         <section>
           <h2 className="mb-4 text-lg font-semibold text-foreground">
-            Collapse 展开收起
+            Module Reveal
           </h2>
-          <DemoPlaceholder title="Collapse" description="手风琴、折叠面板的高度动画" />
+          <DemoPlaceholder
+            title="Module Reveal"
+            description="展开/收起折叠面板、下拉菜单滑出、卡片悬浮展开、抽屉侧边滑动"
+          />
         </section>
 
         <section>
           <h2 className="mb-4 text-lg font-semibold text-foreground">
-            Tabs 标签切换
+            Route Transition
           </h2>
-          <DemoPlaceholder title="Tabs" description="标签页切换的内容滑动与指示器动画" />
+          <DemoPlaceholder
+            title="Route Transition"
+            description="页面共享元素过渡（Hero 动效）、元素跨页面连贯位移"
+          />
         </section>
       </div>
     </div>

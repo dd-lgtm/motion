@@ -37,7 +37,7 @@ export default function RootLayout({
           {/* Main content */}
           <div className="flex flex-1 flex-col ml-64">
             <Header />
-            <main className="flex-1 overflow-y-auto p-8">{children}</main>
+            <main className="flex-1 overflow-y-auto bg-white p-8">{children}</main>
           </div>
         </div>
       </body>

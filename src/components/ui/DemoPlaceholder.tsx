@@ -8,7 +8,7 @@ export default function DemoPlaceholder({
   description = "动效组件 Demo 将在此处展示",
 }: DemoPlaceholderProps) {
   return (
-    <div className="flex flex-col items-center justify-center rounded-xl border border-dashed border-card-border bg-grey-10 p-12 text-center">
+    <div className="flex flex-col items-center justify-center rounded-xl border border-card-border bg-white p-12 text-center">
       <div className="mb-3 flex h-14 w-14 items-center justify-center rounded-full bg-accent-bg">
         <svg
           xmlns="http://www.w3.org/2000/svg"

@@ -7,38 +7,50 @@ export default function ScrollListPage() {
       <div className="mb-8">
         <h1 className="mb-2 text-2xl font-bold text-foreground">内容滚动与列表动效</h1>
         <p className="text-sm text-muted">
-          虚拟滚动、无限滚动、懒加载入场、瀑布流动画、拖拽排序等列表交互
+          列表加载、滚动视差、吸顶悬浮、下拉上拉刷新等滚动相关交互动效
         </p>
       </div>
 
-      {/* Component sections - placeholders */}
+      {/* Component sections */}
       <div className="space-y-8">
         <section>
           <h2 className="mb-4 text-lg font-semibold text-foreground">
-            Scroll Reveal 滚动揭示
+            List Loading
           </h2>
-          <DemoPlaceholder title="Scroll Reveal" description="元素进入视口时的渐显、滑动入场动画" />
+          <DemoPlaceholder
+            title="List Loading"
+            description="列表项从上到下依次延迟浮现、卡片逐个滑入"
+          />
         </section>
 
         <section>
           <h2 className="mb-4 text-lg font-semibold text-foreground">
-            List Transition 列表过渡
+            Scroll Parallax
           </h2>
-          <DemoPlaceholder title="List Transition" description="列表项增删、排序变化时的 FLIP 动画" />
+          <DemoPlaceholder
+            title="Scroll Parallax"
+            description="头部图片随滚动缩放、背景分层慢速移动"
+          />
         </section>
 
         <section>
           <h2 className="mb-4 text-lg font-semibold text-foreground">
-            Infinite Scroll 无限滚动
+            Sticky / Float
           </h2>
-          <DemoPlaceholder title="Infinite Scroll" description="无限滚动加载的过渡与占位动画" />
+          <DemoPlaceholder
+            title="Sticky / Float"
+            description="导航栏滚动渐变、顶部栏压缩变形、按钮悬浮跟随"
+          />
         </section>
 
         <section>
           <h2 className="mb-4 text-lg font-semibold text-foreground">
-            Drag Sort 拖拽排序
+            Pull Refresh
           </h2>
-          <DemoPlaceholder title="Drag Sort" description="拖拽排序的位移过渡与释放回弹" />
+          <DemoPlaceholder
+            title="Pull Refresh"
+            description="指示器旋转、拉伸回弹、释放加载回弹动效"
+          />
         </section>
       </div>
     </div>

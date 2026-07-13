@@ -1,4 +1,5 @@
 import DemoPlaceholder from "@/components/ui/DemoPlaceholder";
+import ClickBounceButton from "@/components/demos/ClickBounceButton";
 
 export default function StatusFeedbackPage() {
   return (
@@ -7,38 +8,47 @@ export default function StatusFeedbackPage() {
       <div className="mb-8">
         <h1 className="mb-2 text-2xl font-bold text-foreground">状态反馈</h1>
         <p className="text-sm text-muted">
-          加载动画、成功提示、错误反馈、进度条、骨架屏等用户操作状态反馈组件
+          用户操作即时反馈，包括点击按压、加载动画、开关切换、输入反馈等交互状态动效
         </p>
       </div>
 
-      {/* Component sections - placeholders */}
+      {/* Component sections */}
       <div className="space-y-8">
         <section>
           <h2 className="mb-4 text-lg font-semibold text-foreground">
-            Loading 加载动画
+            Click / Press
           </h2>
-          <DemoPlaceholder title="Loading 加载动画" description="Spinner、骨架屏、全局加载条等" />
+          <ClickBounceButton />
         </section>
 
         <section>
           <h2 className="mb-4 text-lg font-semibold text-foreground">
-            Message 消息提示
+            Loading
           </h2>
-          <DemoPlaceholder title="Message 消息提示" description="成功、警告、错误、信息提示动画" />
+          <DemoPlaceholder
+            title="Loading"
+            description="环形加载、进度条、骨架屏、点状跳动、文字逐字浮现、下拉刷新动画"
+          />
         </section>
 
         <section>
           <h2 className="mb-4 text-lg font-semibold text-foreground">
-            Progress 进度条
+            Switch / Toggle
           </h2>
-          <DemoPlaceholder title="Progress 进度条" description="线性进度条、环形进度条、步骤进度" />
+          <DemoPlaceholder
+            title="Switch / Toggle"
+            description="滑块拨动、复选框勾选动画、开关渐变过渡、单选框填充动效"
+          />
         </section>
 
         <section>
           <h2 className="mb-4 text-lg font-semibold text-foreground">
-            Notification 通知
+            Input Feedback
           </h2>
-          <DemoPlaceholder title="Notification 通知" description="系统通知、弹窗通知的出入场动画" />
+          <DemoPlaceholder
+            title="Input Feedback"
+            description="输入框聚焦上浮、光标闪烁、输入文字渐显、错误抖动、成功对勾动画"
+          />
         </section>
       </div>
     </div>

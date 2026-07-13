@@ -7,38 +7,40 @@ export default function DecorationPage() {
       <div className="mb-8">
         <h1 className="mb-2 text-2xl font-bold text-foreground">装饰与氛围动效</h1>
         <p className="text-sm text-muted">
-          背景渐变、粒子效果、光影动画、数据可视化装饰等氛围渲染效果
+          辅助视觉渲染，不干扰操作，包括呼吸动效、粒子流光、分割装饰等氛围效果
         </p>
       </div>
 
-      {/* Component sections - placeholders */}
+      {/* Component sections */}
       <div className="space-y-8">
         <section>
           <h2 className="mb-4 text-lg font-semibold text-foreground">
-            Gradient Background 渐变背景
+            Breathing
           </h2>
-          <DemoPlaceholder title="Gradient Background" description="动态渐变、流光背景、Mesh 渐变" />
+          <DemoPlaceholder
+            title="Breathing"
+            description="缓慢放大缩小、透明度循环变化，用于强调未读、重点按钮"
+          />
         </section>
 
         <section>
           <h2 className="mb-4 text-lg font-semibold text-foreground">
-            Particles 粒子效果
+            Particles / Glow
           </h2>
-          <DemoPlaceholder title="Particles" description="粒子系统、鼠标跟随粒子、爆炸粒子" />
+          <DemoPlaceholder
+            title="Particles / Glow"
+            description="支付成功、签到、会员页面星光粒子、渐变流光"
+          />
         </section>
 
         <section>
           <h2 className="mb-4 text-lg font-semibold text-foreground">
-            Glow & Light 光影效果
+            Divider / Decor
           </h2>
-          <DemoPlaceholder title="Glow & Light" description="光晕、光线追踪模拟、霓虹发光效果" />
-        </section>
-
-        <section>
-          <h2 className="mb-4 text-lg font-semibold text-foreground">
-            Morphing 变形动画
-          </h2>
-          <DemoPlaceholder title="Morphing" description="SVG 路径变形、形状过渡、Lottie 动画集成" />
+          <DemoPlaceholder
+            title="Divider / Decor"
+            description="分割线缓慢展开、进度填充流动渐变"
+          />
         </section>
       </div>
     </div>

@@ -26,9 +26,36 @@
   --taimei-grey-90: #333333;
   --taimei-grey-100: #000000;
 
+  --taimei-green-10: #dbffdb;
+  --taimei-green-20: #b5f6b5;
+  --taimei-green-30: #6edb6e;
+  --taimei-green-40: #3ec23e;
   --taimei-green-50: #23a123;
-  --taimei-red-50: #fa4d56;
+  --taimei-green-60: #1a801a;
+  --taimei-green-70: #156115;
+  --taimei-green-80: #0e470e;
+  --taimei-green-90: #092e09;
+  --taimei-green-100: #061c06;
+
+  --taimei-yellow-10: #fef6df;
+  --taimei-yellow-20: #ffebb3;
+  --taimei-yellow-30: #ffd35c;
+  --taimei-yellow-40: #ffc629;
   --taimei-yellow-50: #ffbb00;
+  --taimei-yellow-60: #d69d00;
+  --taimei-yellow-70: #b88702;
+  --taimei-yellow-80: #856200;
+  --taimei-yellow-90: #523c00;
+  --taimei-yellow-100: #2d2100;
+
+  --taimei-red-10: #fff1f1;
+  --taimei-red-20: #ffd7d9;
+  --taimei-red-30: #ffb3b8;
+  --taimei-red-40: #ff8389;
+  --taimei-red-50: #fa4d56;
+  --taimei-red-60: #da1e28;
+  --taimei-red-70: #a2191f;
+  --taimei-red-80: #750e13;
 
   /* ── Semantic aliases ───────────────── */
   --background: var(--taimei-grey-10);
