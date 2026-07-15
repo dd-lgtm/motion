@@ -1,5 +1,9 @@
-import DemoPlaceholder from "@/components/ui/DemoPlaceholder";
+import DemoCard from "@/components/ui/DemoCard";
 import ClickBounceButton from "@/components/demos/ClickBounceButton";
+import ColorChangeButton from "@/components/demos/ColorChangeButton";
+import ThinkingAnimation from "@/components/demos/ThinkingAnimation";
+import AILoadingAnimation from "@/components/demos/AILoadingAnimation";
+import ToggleButton from "@/components/demos/ToggleButton";
 
 export default function StatusFeedbackPage() {
   return (
@@ -18,37 +22,45 @@ export default function StatusFeedbackPage() {
           <h2 className="mb-4 text-lg font-semibold text-foreground">
             Click / Press
           </h2>
-          <ClickBounceButton />
+          <div className="space-y-6">
+            <div>
+              <h3 className="mb-3 text-sm font-medium text-muted">Bounce</h3>
+              <ClickBounceButton />
+            </div>
+            <div>
+              <h3 className="mb-3 text-sm font-medium text-muted">
+                Color Change
+              </h3>
+              <ColorChangeButton />
+            </div>
+          </div>
         </section>
 
         <section>
           <h2 className="mb-4 text-lg font-semibold text-foreground">
             Loading
           </h2>
-          <DemoPlaceholder
-            title="Loading"
-            description="环形加载、进度条、骨架屏、点状跳动、文字逐字浮现、下拉刷新动画"
-          />
+          <div className="space-y-6">
+            <ThinkingAnimation />
+            <AILoadingAnimation />
+          </div>
         </section>
 
         <section>
           <h2 className="mb-4 text-lg font-semibold text-foreground">
             Switch / Toggle
           </h2>
-          <DemoPlaceholder
-            title="Switch / Toggle"
-            description="滑块拨动、复选框勾选动画、开关渐变过渡、单选框填充动效"
-          />
+          <div className="space-y-6">
+            <ToggleButton />
+          </div>
         </section>
 
         <section>
           <h2 className="mb-4 text-lg font-semibold text-foreground">
             Input Feedback
           </h2>
-          <DemoPlaceholder
-            title="Input Feedback"
-            description="输入框聚焦上浮、光标闪烁、输入文字渐显、错误抖动、成功对勾动画"
-          />
+          <DemoCard code="">
+          </DemoCard>
         </section>
       </div>
     </div>

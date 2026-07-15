@@ -1,4 +1,4 @@
-import DemoPlaceholder from "@/components/ui/DemoPlaceholder";
+import DemoCard from "@/components/ui/DemoCard";
 
 export default function PageTransitionPage() {
   return (
@@ -17,40 +17,32 @@ export default function PageTransitionPage() {
           <h2 className="mb-4 text-lg font-semibold text-foreground">
             Page Transition
           </h2>
-          <DemoPlaceholder
-            title="Page Transition"
-            description="左右滑页、上下推拉、淡入淡出、缩放进入、翻转、立方体切换、蒙层渐显"
-          />
+          <DemoCard code="">
+          </DemoCard>
         </section>
 
         <section>
           <h2 className="mb-4 text-lg font-semibold text-foreground">
             Modal / Overlay
           </h2>
-          <DemoPlaceholder
-            title="Modal / Overlay"
-            description="底部弹出、居中缩放弹出、侧边抽屉滑入、蒙层淡黑、关闭反向退场"
-          />
+          <DemoCard code="">
+          </DemoCard>
         </section>
 
         <section>
           <h2 className="mb-4 text-lg font-semibold text-foreground">
             Module Reveal
           </h2>
-          <DemoPlaceholder
-            title="Module Reveal"
-            description="展开/收起折叠面板、下拉菜单滑出、卡片悬浮展开、抽屉侧边滑动"
-          />
+          <DemoCard code="">
+          </DemoCard>
         </section>
 
         <section>
           <h2 className="mb-4 text-lg font-semibold text-foreground">
             Route Transition
           </h2>
-          <DemoPlaceholder
-            title="Route Transition"
-            description="页面共享元素过渡（Hero 动效）、元素跨页面连贯位移"
-          />
+          <DemoCard code="">
+          </DemoCard>
         </section>
       </div>
     </div>

@@ -1,4 +1,4 @@
-import DemoPlaceholder from "@/components/ui/DemoPlaceholder";
+import DemoCard from "@/components/ui/DemoCard";
 
 export default function DecorationPage() {
   return (
@@ -17,30 +17,24 @@ export default function DecorationPage() {
           <h2 className="mb-4 text-lg font-semibold text-foreground">
             Breathing
           </h2>
-          <DemoPlaceholder
-            title="Breathing"
-            description="缓慢放大缩小、透明度循环变化，用于强调未读、重点按钮"
-          />
+          <DemoCard code="">
+          </DemoCard>
         </section>
 
         <section>
           <h2 className="mb-4 text-lg font-semibold text-foreground">
             Particles / Glow
           </h2>
-          <DemoPlaceholder
-            title="Particles / Glow"
-            description="支付成功、签到、会员页面星光粒子、渐变流光"
-          />
+          <DemoCard code="">
+          </DemoCard>
         </section>
 
         <section>
           <h2 className="mb-4 text-lg font-semibold text-foreground">
             Divider / Decor
           </h2>
-          <DemoPlaceholder
-            title="Divider / Decor"
-            description="分割线缓慢展开、进度填充流动渐变"
-          />
+          <DemoCard code="">
+          </DemoCard>
         </section>
       </div>
     </div>

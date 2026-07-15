@@ -1,4 +1,4 @@
-import DemoPlaceholder from "@/components/ui/DemoPlaceholder";
+import DemoCard from "@/components/ui/DemoCard";
 
 export default function ScrollListPage() {
   return (
@@ -17,40 +17,32 @@ export default function ScrollListPage() {
           <h2 className="mb-4 text-lg font-semibold text-foreground">
             List Loading
           </h2>
-          <DemoPlaceholder
-            title="List Loading"
-            description="列表项从上到下依次延迟浮现、卡片逐个滑入"
-          />
+          <DemoCard code="">
+          </DemoCard>
         </section>
 
         <section>
           <h2 className="mb-4 text-lg font-semibold text-foreground">
             Scroll Parallax
           </h2>
-          <DemoPlaceholder
-            title="Scroll Parallax"
-            description="头部图片随滚动缩放、背景分层慢速移动"
-          />
+          <DemoCard code="">
+          </DemoCard>
         </section>
 
         <section>
           <h2 className="mb-4 text-lg font-semibold text-foreground">
             Sticky / Float
           </h2>
-          <DemoPlaceholder
-            title="Sticky / Float"
-            description="导航栏滚动渐变、顶部栏压缩变形、按钮悬浮跟随"
-          />
+          <DemoCard code="">
+          </DemoCard>
         </section>
 
         <section>
           <h2 className="mb-4 text-lg font-semibold text-foreground">
             Pull Refresh
           </h2>
-          <DemoPlaceholder
-            title="Pull Refresh"
-            description="指示器旋转、拉伸回弹、释放加载回弹动效"
-          />
+          <DemoCard code="">
+          </DemoCard>
         </section>
       </div>
     </div>

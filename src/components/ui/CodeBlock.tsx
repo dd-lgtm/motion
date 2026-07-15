@@ -54,9 +54,20 @@ export default function CodeBlock({
         <div className="flex justify-center border-t border-gray-200 py-2">
           <button
             onClick={() => setExpanded(!expanded)}
-            className="text-xs text-gray-400 transition-colors hover:text-gray-600"
+            className="flex items-center justify-center transition-colors hover:text-gray-600"
+            aria-label={expanded ? "收起" : "展开"}
           >
-            {expanded ? "▲" : "▼"}
+            <img
+              src="/Icons/arrow-down-s-line.svg"
+              alt=""
+              width={16}
+              height={16}
+              className="text-gray-400 transition-transform duration-200"
+              style={{
+                transform: expanded ? "rotate(180deg)" : "rotate(0deg)",
+                filter: "invert(62%) sepia(0%) saturate(0%) brightness(92%) contrast(88%)",
+              }}
+            />
           </button>
         </div>
       )}

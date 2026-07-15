@@ -95,15 +95,15 @@ export default function ClickBounceButton() {
   return (
     <motion.button
       key={key}
-      style={{ backgroundColor: "#A7CCB4" }}
-      className="rounded-sm px-3 py-1"
+      style={{ backgroundColor: "#000000", width: 134, height: 56, borderRadius: 8 }}
+      className="cursor-pointer"
       initial="idle"
       animate={playing ? "clicked" : "idle"}
       variants={variants}
       onAnimationComplete={() => setPlaying(false)}
       onClick={() => { setKey(k => k + 1); setPlaying(true); }}
     >
-      <span style={{ color: "#398459" }}>button</span>
+      <span style={{ color: "#ffffff", fontSize: 24 }}>button</span>
     </motion.button>
   );
 }`;
@@ -119,18 +119,21 @@ export default function ClickBounceButton() {
   }, [isAnimating]);
 
   return (
-    <DemoCard code={displayCode}>
+    <DemoCard
+      code={displayCode}
+      label="QQ弹弹"
+    >
       <motion.button
         key={animKey}
-        className="inline-flex items-center justify-center gap-2.5 rounded-sm px-3 py-1"
-        style={{ backgroundColor: "#A7CCB4" }}
+        className="inline-flex cursor-pointer items-center justify-center gap-2.5"
+        style={{ backgroundColor: "#000000", width: 134, height: 56, borderRadius: 8 }}
         initial="idle"
         animate={isAnimating ? "clicked" : "idle"}
         variants={clickAnimationVariants}
         onAnimationComplete={() => setIsAnimating(false)}
         onClick={handleClick}
       >
-        <span className="text-sm font-normal" style={{ color: "#398459" }}>
+        <span className="font-normal" style={{ color: "#ffffff", fontSize: 24 }}>
           button
         </span>
       </motion.button>
