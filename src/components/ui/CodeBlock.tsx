@@ -25,17 +25,17 @@ export default function CodeBlock({
   }, [code, maxLines]);
 
   return (
-    <div className="relative h-full overflow-hidden rounded-lg bg-white">
+    <div className="relative h-full overflow-hidden rounded-lg bg-card-bg">
       {/* Language badge */}
-      <div className="flex items-center justify-between border-b border-gray-200 px-4 py-2">
-        <span className="text-xs text-gray-400">{language}</span>
+      <div className="flex items-center justify-between border-b border-card-border px-4 py-2">
+        <span className="text-xs text-muted">{language}</span>
       </div>
 
       {/* Code content */}
       <div className="relative">
         <pre
           ref={codeRef}
-          className="overflow-x-auto p-4 font-mono text-[13px] leading-6 text-gray-700"
+          className="overflow-x-auto p-4 font-mono text-[13px] leading-6 text-foreground"
           style={{
             maxHeight: expanded ? "none" : `${maxLines * 24 + 32}px`,
           }}
@@ -45,16 +45,16 @@ export default function CodeBlock({
 
         {/* Gradient overlay when collapsed */}
         {needsCollapse && !expanded && (
-          <div className="pointer-events-none absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-t from-white to-transparent" />
+          <div className="pointer-events-none absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-t from-card-bg to-transparent" />
         )}
       </div>
 
       {/* Expand/Collapse button */}
       {needsCollapse && (
-        <div className="flex justify-center border-t border-gray-200 py-2">
+        <div className="flex justify-center border-t border-card-border py-2">
           <button
             onClick={() => setExpanded(!expanded)}
-            className="flex items-center justify-center transition-colors hover:text-gray-600"
+            className="flex items-center justify-center text-muted transition-colors hover:text-foreground"
             aria-label={expanded ? "收起" : "展开"}
           >
             <img
@@ -62,7 +62,7 @@ export default function CodeBlock({
               alt=""
               width={16}
               height={16}
-              className="text-gray-400 transition-transform duration-200"
+              className="transition-transform duration-200"
               style={{
                 transform: expanded ? "rotate(180deg)" : "rotate(0deg)",
                 filter: "invert(62%) sepia(0%) saturate(0%) brightness(92%) contrast(88%)",

@@ -66,13 +66,6 @@ export default function Sidebar() {
         })}
       </nav>
 
-      {/* Footer */}
-      <div className="border-t border-sidebar-border px-4 py-3">
-        <div className="flex items-center gap-2 text-xs text-muted">
-          <span className="inline-block h-2 w-2 rounded-full bg-taimei-green-50"></span>
-          v0.1.0 · 组件库建设中
-        </div>
-      </div>
     </aside>
   );
 }

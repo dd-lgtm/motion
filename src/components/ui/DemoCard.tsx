@@ -21,10 +21,10 @@ export default function DemoCard({
       </div>
 
       {/* Right: Demo */}
-      <div className="flex flex-col bg-white">
+      <div className="flex flex-col bg-card-bg">
         {label && (
-          <div className="flex items-center border-b border-gray-200 px-4 py-2">
-            <span className="text-xs text-gray-400">{label}</span>
+          <div className="flex items-center border-b border-card-border px-4 py-2">
+            <span className="text-xs text-muted">{label}</span>
           </div>
         )}
         <div className="flex flex-1 items-center justify-center p-8">
